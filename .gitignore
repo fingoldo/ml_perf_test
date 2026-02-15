@@ -1,0 +1,30 @@
+# Environment variables
+.env
+
+# Python cache folders
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+*.ipynb
+
+# CB folders
+catboost_info/
+
+# Full databases
+*.db
+
+# Logs
+*.log
+*.log.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# big data files 
+data/
+*.bak
+*.parquet
+*.csv
+*.pkl
